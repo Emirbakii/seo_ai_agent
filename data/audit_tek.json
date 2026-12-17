@@ -1,0 +1,72 @@
+{
+  "pages": [
+    {
+      "url": "https://www.kamusolar.com/urun/havensis-30a-mppt-solar-sarj-kontrol-12-24v-solar-30amps",
+      "status": 200,
+      "kind": "product",
+      "facts": {
+        "name": "Havensis 30A Mppt Şarj Kontrol Cihazı 12/24 Volt",
+        "sku": "S30AMPS",
+        "warranty_months": "24",
+        "price": "5.254,17",
+        "category": "",
+        "brand": "",
+        "aciklama": "Yorumlar Taksit Seçenekleri Önerileriniz Ürün Bilgisi Trendyol üzerinden almak için TIKLAYINIZ. Hepsiburada üzerinden almak için TIKLAYINIZ Ürünün ücretsiz kargo ile gönderimi sağlanacaktır. 12 volt sistem için bağlanacak maksimum panel gücü 1200 Watt olmalıdır. GENEL BİLGİLER 12V-24V 30A MPPT Solar Şarj Kontrol Cihazı, Maksimum Güç Noktası İzleme sistemiyle solar panelin ürettiği gücün neredeyse tamamını yüke ve akülere aktarmasıyla ön plana çıkar. DC-DC dönüştürücü Tepe verimi %98 ve Mpp nokta",
+        "ozellikler": []
+      },
+      "title": "Havensis 30A Mppt Şarj Kontrol Cihazı 12/24 Volt",
+      "desc": "Havensis 40A MPPT Şarj Kontrol Cihazı 12/24V güneş enerjisi sistemlerinde maksimum verim sağlar. %99’a varan MPPT izleme performansı ile panel gücünü en üst seviyede aküye aktarır. Jel, AGM ve lityum akü uyumlu yapısı, gelişmiş koruma sistemleri ve LCD ekran desteği ile karavan, tekne ve off-grid sistemler için ideal çözümdür. Enerjinizi akıllıca yönetin, kayıpları minimuma indirin.",
+      "h1s": [
+        "Havensis 30A Mppt Şarj Kontrol Cihazı 12/24 Volt"
+      ],
+      "canonical": "https://www.kamusolar.com/urun/havensis-30a-mppt-solar-sarj-kontrol-12-24v-solar-30amps",
+      "robots": "index, follow",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no, minimal-ui",
+      "og": {
+        "title": "Havensis 30A Mppt Şarj Kontrol Cihazı 12/24 Volt",
+        "description": "Havensis 40A MPPT Şarj Kontrol Cihazı 12/24V güneş enerjisi sistemlerinde maksimum verim sağlar. %99’a varan MPPT izleme performansı ile panel gücünü en üst seviyede aküye aktarır. Jel, AGM ve lityum akü uyumlu yapısı, gelişmiş koruma sistemleri ve LCD ekran desteği ile karavan, tekne ve off-grid sistemler için ideal çözümdür. Enerjinizi akıllıca yönetin, kayıpları minimuma indirin.",
+        "image": "https://www.kamusolar.com/idea/jx/97/myassets/products/128/havensis-30a-mppt-sarj-kontrol-cihazi-12-24-volt-55157.jpeg?revision=1796315015"
+      },
+      "imgs_noalt": 7,
+      "desc_words": 514,
+      "price_zero": false
+    }
+  ],
+  "issues": [
+    {
+      "id": "desc_long",
+      "severity": "Medium",
+      "url": "https://www.kamusolar.com/urun/havensis-30a-mppt-solar-sarj-kontrol-12-24v-solar-30amps",
+      "msg": "Description 158 karakterden uzun (385 krk)",
+      "fixable": true
+    },
+    {
+      "id": "title_no_brand",
+      "severity": "Low",
+      "url": "https://www.kamusolar.com/urun/havensis-30a-mppt-solar-sarj-kontrol-12-24v-solar-30amps",
+      "msg": "Title'da marka adı yok",
+      "fixable": true
+    },
+    {
+      "id": "viewport_zoom",
+      "severity": "Medium",
+      "url": "https://www.kamusolar.com/urun/havensis-30a-mppt-solar-sarj-kontrol-12-24v-solar-30amps",
+      "msg": "Viewport yakınlaştırmayı engelliyor (user-scalable=no)",
+      "fixable": false
+    },
+    {
+      "id": "img_alt",
+      "severity": "Low",
+      "url": "https://www.kamusolar.com/urun/havensis-30a-mppt-solar-sarj-kontrol-12-24v-solar-30amps",
+      "msg": "Alt metni olmayan görsel (7 görsel)",
+      "fixable": false
+    },
+    {
+      "id": "desc_dup",
+      "severity": "Medium",
+      "url": "https://www.kamusolar.com/urun/havensis-30a-mppt-solar-sarj-kontrol-12-24v-solar-30amps",
+      "msg": "Aynı description birden fazla sayfada (4 sayfada)",
+      "fixable": true
+    }
+  ]
+}

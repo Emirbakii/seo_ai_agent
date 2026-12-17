@@ -1,0 +1,616 @@
+{
+ "pages": [
+  {
+   "url": "http://127.0.0.1:8765/",
+   "status": 200,
+   "kind": "home",
+   "facts": {},
+   "title": "Kamusolar",
+   "desc": "",
+   "h1s": [
+    "Kamusolar"
+   ],
+   "canonical": "",
+   "robots": "",
+   "viewport": "width=device-width, initial-scale=1, user-scalable=no",
+   "og": {
+    "title": "",
+    "description": "",
+    "image": ""
+   },
+   "imgs_noalt": 0,
+   "price_zero": false
+  },
+  {
+   "url": "http://127.0.0.1:8765/urun/1",
+   "status": 200,
+   "kind": "product",
+   "facts": {
+    "name": "700W BIFACIAL TOPCON GÜNEŞ PANELİ",
+    "sku": "SLRPNL0700TPCHC",
+    "warranty_months": "24",
+    "price": "8.793,05",
+    "category": "Katalog",
+    "brand": "",
+    "aciklama": "Yorumlar Ürün Bilgisi 700W Bifacial Topcon Güneş Paneli̇ için teknik değerler aşağıdadır. Maksimum Güç 700 W Hücre Tipi N-Type TOPCon Verim %22,5",
+    "ozellikler": [
+     "Maksimum Güç: 700 W",
+     "Hücre Tipi: N-Type TOPCon",
+     "Verim: %22,5"
+    ]
+   },
+   "title": "700W Bifacial TOPCON Güneş Paneli Fiyatı | Kamusolar",
+   "desc": "700W Bifacial TOPCON Güneş Paneli Kamusolar'da. 24 ay garanti. Fiyat ve teknik değerler için ürün sayfasını inceleyin.",
+   "h1s": [
+    "700W BIFACIAL TOPCON GÜNEŞ PANELİ"
+   ],
+   "canonical": "",
+   "robots": "",
+   "viewport": "width=device-width, initial-scale=1, user-scalable=no",
+   "og": {
+    "title": "",
+    "description": "",
+    "image": ""
+   },
+   "imgs_noalt": 0,
+   "desc_words": 22,
+   "price_zero": false
+  },
+  {
+   "url": "http://127.0.0.1:8765/urun/2",
+   "status": 200,
+   "kind": "product",
+   "facts": {
+    "name": "ATL 550W HALF-CUT TEK YÖNLÜ GÜNEŞ PANELİ",
+    "sku": "ATL550HC",
+    "warranty_months": "24",
+    "price": "0,00",
+    "category": "Katalog",
+    "brand": "ATL",
+    "aciklama": "Yorumlar Ürün Bilgisi Atl 550W Half-Cut Tek Yönlü Güneş Paneli̇ için teknik değerler aşağıdadır. Maksimum Güç 550 W Hücre Tipi Half-Cut Monokristal",
+    "ozellikler": [
+     "Maksimum Güç: 550 W",
+     "Hücre Tipi: Half-Cut Monokristal"
+    ]
+   },
+   "title": "ATL 550W Half-Cut Tek Yönlü Güneş Paneli Fiyatı | Kamusolar",
+   "desc": "ATL 550W Half-Cut Tek Yönlü Güneş Paneli Kamusolar'da. 24 ay garanti. Fiyat ve teknik değerler için ürün sayfasını inceleyin.",
+   "h1s": [
+    "ATL 550W HALF-CUT TEK YÖNLÜ GÜNEŞ PANELİ"
+   ],
+   "canonical": "",
+   "robots": "",
+   "viewport": "width=device-width, initial-scale=1, user-scalable=no",
+   "og": {
+    "title": "",
+    "description": "",
+    "image": ""
+   },
+   "imgs_noalt": 0,
+   "desc_words": 22,
+   "price_zero": true
+  },
+  {
+   "url": "http://127.0.0.1:8765/urun/3",
+   "status": 200,
+   "kind": "product",
+   "facts": {
+    "name": "VICTRON SMARTSOLAR MPPT 100/30 ŞARJ KONTROL CİHAZI",
+    "sku": "VCTMPPT10030",
+    "warranty_months": "60",
+    "price": "7.250,00",
+    "category": "Katalog",
+    "brand": "",
+    "aciklama": "Yorumlar Ürün Bilgisi Victron Smartsolar Mppt 100/30 Şarj Kontrol Ci̇hazi için teknik değerler aşağıdadır. Maksimum PV Gerilimi 100 V Şarj Akımı 30 A",
+    "ozellikler": [
+     "Maksimum PV Gerilimi: 100 V",
+     "Şarj Akımı: 30 A"
+    ]
+   },
+   "title": "Victron Smartsolar MPPT 100/30 Şarj Kontrol | Kamusolar",
+   "desc": "Victron Smartsolar MPPT 100/30 Şarj Kontrol Cihazı Kamusolar'da. 60 ay garanti. Fiyat ve teknik değerler için ürün sayfasını inceleyin.",
+   "h1s": [
+    "VICTRON SMARTSOLAR MPPT 100/30 ŞARJ KONTROL CİHAZI"
+   ],
+   "canonical": "",
+   "robots": "",
+   "viewport": "width=device-width, initial-scale=1, user-scalable=no",
+   "og": {
+    "title": "",
+    "description": "",
+    "image": ""
+   },
+   "imgs_noalt": 0,
+   "desc_words": 23,
+   "price_zero": false
+  },
+  {
+   "url": "http://127.0.0.1:8765/urun/4",
+   "status": 200,
+   "kind": "product",
+   "facts": {
+    "name": "PYLONTECH US5000 LİTYUM AKÜ",
+    "sku": "PYLUS5000",
+    "warranty_months": "120",
+    "price": "38.900,00",
+    "category": "Katalog",
+    "brand": "Pylontech",
+    "aciklama": "Yorumlar Ürün Bilgisi Pylontech Us5000 Li̇tyum Akü için teknik değerler aşağıdadır. Nominal Gerilim 48 V Kapasite 4,8 kWh",
+    "ozellikler": [
+     "Nominal Gerilim: 48 V",
+     "Kapasite: 4,8 kWh"
+    ]
+   },
+   "title": "Pylontech US5000 Lityum Akü Fiyatı | Kamusolar",
+   "desc": "Pylontech US5000 Lityum Akü Kamusolar'da. 120 ay garanti. Nominal Gerilim: 48 V; Kapasite: 4,8 kWh. Fiyat ve teknik değerler için ürün sayfasını inceleyin.",
+   "h1s": [
+    "PYLONTECH US5000 LİTYUM AKÜ"
+   ],
+   "canonical": "",
+   "robots": "",
+   "viewport": "width=device-width, initial-scale=1, user-scalable=no",
+   "og": {
+    "title": "",
+    "description": "",
+    "image": ""
+   },
+   "imgs_noalt": 0,
+   "desc_words": 18,
+   "price_zero": false
+  },
+  {
+   "url": "http://127.0.0.1:8765/urun/5",
+   "status": 200,
+   "kind": "product",
+   "facts": {
+    "name": "DEYE 5KW HİBRİT İNVERTER",
+    "sku": "DEYE5KW",
+    "warranty_months": "60",
+    "price": "42.500,00",
+    "category": "Katalog",
+    "brand": "Deye",
+    "aciklama": "Yorumlar Ürün Bilgisi Deye 5Kw Hi̇bri̇t İnverter için teknik değerler aşağıdadır. Nominal Güç 5 kW Faz Tek Faz",
+    "ozellikler": [
+     "Nominal Güç: 5 kW",
+     "Faz: Tek Faz"
+    ]
+   },
+   "title": "Deye 5KW Hibrit İnverter Fiyatı ve Özellikleri | Kamusolar",
+   "desc": "Deye 5KW Hibrit İnverter Kamusolar'da. 60 ay garanti. Nominal Güç: 5 kW; Faz: Tek Faz. Fiyat ve teknik değerler için ürün sayfasını inceleyin.",
+   "h1s": [
+    "DEYE 5KW HİBRİT İNVERTER"
+   ],
+   "canonical": "",
+   "robots": "",
+   "viewport": "width=device-width, initial-scale=1, user-scalable=no",
+   "og": {
+    "title": "",
+    "description": "",
+    "image": ""
+   },
+   "imgs_noalt": 0,
+   "desc_words": 18,
+   "price_zero": false
+  },
+  {
+   "url": "http://127.0.0.1:8765/urun/6",
+   "status": 200,
+   "kind": "product",
+   "facts": {
+    "name": "100AH 12V AGM JEL AKÜ",
+    "sku": "AGM12V100",
+    "warranty_months": "12",
+    "price": "9.800,00",
+    "category": "Katalog",
+    "brand": "",
+    "aciklama": "Yorumlar Ürün Bilgisi 100Ah 12V Agm Jel Akü için teknik değerler aşağıdadır. Kapasite 100 Ah Gerilim 12 V",
+    "ozellikler": [
+     "Kapasite: 100 Ah",
+     "Gerilim: 12 V"
+    ]
+   },
+   "title": "100AH 12V AGM JEL Akü Fiyatı ve Özellikleri | Kamusolar",
+   "desc": "100AH 12V AGM JEL Akü Kamusolar'da. 12 ay garanti. Kapasite: 100 Ah; Gerilim: 12 V. Fiyat ve teknik değerler için ürün sayfasını inceleyin.",
+   "h1s": [
+    "100AH 12V AGM JEL AKÜ"
+   ],
+   "canonical": "",
+   "robots": "",
+   "viewport": "width=device-width, initial-scale=1, user-scalable=no",
+   "og": {
+    "title": "",
+    "description": "",
+    "image": ""
+   },
+   "imgs_noalt": 0,
+   "desc_words": 18,
+   "price_zero": false
+  },
+  {
+   "url": "http://127.0.0.1:8765/kategori/gunes-paneli",
+   "status": 200,
+   "kind": "category",
+   "facts": {
+    "name": "Güneş Paneli",
+    "count": "2",
+    "brands": []
+   },
+   "title": "Güneş Paneli Çeşitleri ve Fiyatları | Kamusolar",
+   "desc": "Güneş Paneli modelleri ve fiyatları Kamusolar'da. 2 ürün arasından seçim yapın. Marka ve özelliğe göre filtreleyip karşılaştırın.",
+   "h1s": [
+    "Güneş Paneli Modelleri"
+   ],
+   "canonical": "",
+   "robots": "",
+   "viewport": "width=device-width, initial-scale=1, user-scalable=no",
+   "og": {
+    "title": "",
+    "description": "",
+    "image": ""
+   },
+   "imgs_noalt": 0,
+   "price_zero": false
+  },
+  {
+   "url": "http://127.0.0.1:8765/kategori/aku",
+   "status": 200,
+   "kind": "category",
+   "facts": {
+    "name": "Akü",
+    "count": "2",
+    "brands": []
+   },
+   "title": "Akü Çeşitleri ve Fiyatları | Kamusolar",
+   "desc": "Akü modelleri ve fiyatları Kamusolar'da. 2 ürün arasından seçim yapın. Marka ve özelliğe göre filtreleyip karşılaştırın.",
+   "h1s": [
+    "Akü Modelleri"
+   ],
+   "canonical": "",
+   "robots": "",
+   "viewport": "width=device-width, initial-scale=1, user-scalable=no",
+   "og": {
+    "title": "",
+    "description": "",
+    "image": ""
+   },
+   "imgs_noalt": 0,
+   "price_zero": false
+  },
+  {
+   "url": "http://127.0.0.1:8765/blog/icerik/corum-solar-aku",
+   "status": 200,
+   "kind": "blog",
+   "facts": {},
+   "title": "Çorum Solar Akü",
+   "desc": "Çorum solar akü",
+   "h1s": [
+    "Çorum Solar Akü"
+   ],
+   "canonical": "",
+   "robots": "",
+   "viewport": "width=device-width, initial-scale=1, user-scalable=no",
+   "og": {
+    "title": "",
+    "description": "",
+    "image": ""
+   },
+   "imgs_noalt": 0,
+   "stuff": {
+    "words": 70,
+    "top": "çorum solar",
+    "count": 8
+   },
+   "blog": {
+    "words": 70,
+    "headings": [],
+    "qa": 0,
+    "defs": 0,
+    "links": 0
+   },
+   "price_zero": false
+  }
+ ],
+ "issues": [
+  {
+   "id": "desc_missing",
+   "severity": "High",
+   "url": "http://127.0.0.1:8765/",
+   "msg": "Meta description yok",
+   "fixable": true
+  },
+  {
+   "id": "canonical_missing",
+   "severity": "High",
+   "url": "http://127.0.0.1:8765/",
+   "msg": "Canonical yok",
+   "fixable": false
+  },
+  {
+   "id": "og_missing",
+   "severity": "Low",
+   "url": "http://127.0.0.1:8765/",
+   "msg": "Open Graph etiketleri eksik",
+   "fixable": false
+  },
+  {
+   "id": "viewport_zoom",
+   "severity": "Medium",
+   "url": "http://127.0.0.1:8765/",
+   "msg": "Viewport yakınlaştırmayı engelliyor (user-scalable=no)",
+   "fixable": false
+  },
+  {
+   "id": "canonical_missing",
+   "severity": "High",
+   "url": "http://127.0.0.1:8765/urun/1",
+   "msg": "Canonical yok",
+   "fixable": false
+  },
+  {
+   "id": "og_missing",
+   "severity": "Low",
+   "url": "http://127.0.0.1:8765/urun/1",
+   "msg": "Open Graph etiketleri eksik",
+   "fixable": false
+  },
+  {
+   "id": "viewport_zoom",
+   "severity": "Medium",
+   "url": "http://127.0.0.1:8765/urun/1",
+   "msg": "Viewport yakınlaştırmayı engelliyor (user-scalable=no)",
+   "fixable": false
+  },
+  {
+   "id": "product_thin",
+   "severity": "Medium",
+   "url": "http://127.0.0.1:8765/urun/1",
+   "msg": "Ürün açıklaması çok kısa (22 kelime)",
+   "fixable": false
+  },
+  {
+   "id": "canonical_missing",
+   "severity": "High",
+   "url": "http://127.0.0.1:8765/urun/2",
+   "msg": "Canonical yok",
+   "fixable": false
+  },
+  {
+   "id": "og_missing",
+   "severity": "Low",
+   "url": "http://127.0.0.1:8765/urun/2",
+   "msg": "Open Graph etiketleri eksik",
+   "fixable": false
+  },
+  {
+   "id": "viewport_zoom",
+   "severity": "Medium",
+   "url": "http://127.0.0.1:8765/urun/2",
+   "msg": "Viewport yakınlaştırmayı engelliyor (user-scalable=no)",
+   "fixable": false
+  },
+  {
+   "id": "price_zero",
+   "severity": "High",
+   "url": "http://127.0.0.1:8765/urun/2",
+   "msg": "0 TL fiyat görünüyor",
+   "fixable": false
+  },
+  {
+   "id": "product_thin",
+   "severity": "Medium",
+   "url": "http://127.0.0.1:8765/urun/2",
+   "msg": "Ürün açıklaması çok kısa (22 kelime)",
+   "fixable": false
+  },
+  {
+   "id": "canonical_missing",
+   "severity": "High",
+   "url": "http://127.0.0.1:8765/urun/3",
+   "msg": "Canonical yok",
+   "fixable": false
+  },
+  {
+   "id": "og_missing",
+   "severity": "Low",
+   "url": "http://127.0.0.1:8765/urun/3",
+   "msg": "Open Graph etiketleri eksik",
+   "fixable": false
+  },
+  {
+   "id": "viewport_zoom",
+   "severity": "Medium",
+   "url": "http://127.0.0.1:8765/urun/3",
+   "msg": "Viewport yakınlaştırmayı engelliyor (user-scalable=no)",
+   "fixable": false
+  },
+  {
+   "id": "product_thin",
+   "severity": "Medium",
+   "url": "http://127.0.0.1:8765/urun/3",
+   "msg": "Ürün açıklaması çok kısa (23 kelime)",
+   "fixable": false
+  },
+  {
+   "id": "canonical_missing",
+   "severity": "High",
+   "url": "http://127.0.0.1:8765/urun/4",
+   "msg": "Canonical yok",
+   "fixable": false
+  },
+  {
+   "id": "og_missing",
+   "severity": "Low",
+   "url": "http://127.0.0.1:8765/urun/4",
+   "msg": "Open Graph etiketleri eksik",
+   "fixable": false
+  },
+  {
+   "id": "viewport_zoom",
+   "severity": "Medium",
+   "url": "http://127.0.0.1:8765/urun/4",
+   "msg": "Viewport yakınlaştırmayı engelliyor (user-scalable=no)",
+   "fixable": false
+  },
+  {
+   "id": "product_thin",
+   "severity": "Medium",
+   "url": "http://127.0.0.1:8765/urun/4",
+   "msg": "Ürün açıklaması çok kısa (18 kelime)",
+   "fixable": false
+  },
+  {
+   "id": "canonical_missing",
+   "severity": "High",
+   "url": "http://127.0.0.1:8765/urun/5",
+   "msg": "Canonical yok",
+   "fixable": false
+  },
+  {
+   "id": "og_missing",
+   "severity": "Low",
+   "url": "http://127.0.0.1:8765/urun/5",
+   "msg": "Open Graph etiketleri eksik",
+   "fixable": false
+  },
+  {
+   "id": "viewport_zoom",
+   "severity": "Medium",
+   "url": "http://127.0.0.1:8765/urun/5",
+   "msg": "Viewport yakınlaştırmayı engelliyor (user-scalable=no)",
+   "fixable": false
+  },
+  {
+   "id": "product_thin",
+   "severity": "Medium",
+   "url": "http://127.0.0.1:8765/urun/5",
+   "msg": "Ürün açıklaması çok kısa (18 kelime)",
+   "fixable": false
+  },
+  {
+   "id": "canonical_missing",
+   "severity": "High",
+   "url": "http://127.0.0.1:8765/urun/6",
+   "msg": "Canonical yok",
+   "fixable": false
+  },
+  {
+   "id": "og_missing",
+   "severity": "Low",
+   "url": "http://127.0.0.1:8765/urun/6",
+   "msg": "Open Graph etiketleri eksik",
+   "fixable": false
+  },
+  {
+   "id": "viewport_zoom",
+   "severity": "Medium",
+   "url": "http://127.0.0.1:8765/urun/6",
+   "msg": "Viewport yakınlaştırmayı engelliyor (user-scalable=no)",
+   "fixable": false
+  },
+  {
+   "id": "product_thin",
+   "severity": "Medium",
+   "url": "http://127.0.0.1:8765/urun/6",
+   "msg": "Ürün açıklaması çok kısa (18 kelime)",
+   "fixable": false
+  },
+  {
+   "id": "canonical_missing",
+   "severity": "High",
+   "url": "http://127.0.0.1:8765/kategori/gunes-paneli",
+   "msg": "Canonical yok",
+   "fixable": false
+  },
+  {
+   "id": "og_missing",
+   "severity": "Low",
+   "url": "http://127.0.0.1:8765/kategori/gunes-paneli",
+   "msg": "Open Graph etiketleri eksik",
+   "fixable": false
+  },
+  {
+   "id": "viewport_zoom",
+   "severity": "Medium",
+   "url": "http://127.0.0.1:8765/kategori/gunes-paneli",
+   "msg": "Viewport yakınlaştırmayı engelliyor (user-scalable=no)",
+   "fixable": false
+  },
+  {
+   "id": "canonical_missing",
+   "severity": "High",
+   "url": "http://127.0.0.1:8765/kategori/aku",
+   "msg": "Canonical yok",
+   "fixable": false
+  },
+  {
+   "id": "og_missing",
+   "severity": "Low",
+   "url": "http://127.0.0.1:8765/kategori/aku",
+   "msg": "Open Graph etiketleri eksik",
+   "fixable": false
+  },
+  {
+   "id": "viewport_zoom",
+   "severity": "Medium",
+   "url": "http://127.0.0.1:8765/kategori/aku",
+   "msg": "Viewport yakınlaştırmayı engelliyor (user-scalable=no)",
+   "fixable": false
+  },
+  {
+   "id": "canonical_missing",
+   "severity": "High",
+   "url": "http://127.0.0.1:8765/blog/icerik/corum-solar-aku",
+   "msg": "Canonical yok",
+   "fixable": false
+  },
+  {
+   "id": "og_missing",
+   "severity": "Low",
+   "url": "http://127.0.0.1:8765/blog/icerik/corum-solar-aku",
+   "msg": "Open Graph etiketleri eksik",
+   "fixable": false
+  },
+  {
+   "id": "viewport_zoom",
+   "severity": "Medium",
+   "url": "http://127.0.0.1:8765/blog/icerik/corum-solar-aku",
+   "msg": "Viewport yakınlaştırmayı engelliyor (user-scalable=no)",
+   "fixable": false
+  },
+  {
+   "id": "blog_short",
+   "severity": "Medium",
+   "url": "http://127.0.0.1:8765/blog/icerik/corum-solar-aku",
+   "msg": "Blog çok kısa (300 kelimeden az) (70 kelime)",
+   "fixable": false
+  },
+  {
+   "id": "blog_structure",
+   "severity": "Medium",
+   "url": "http://127.0.0.1:8765/blog/icerik/corum-solar-aku",
+   "msg": "Blogda H2/H3 alt başlığı yok",
+   "fixable": false
+  },
+  {
+   "id": "blog_no_qa",
+   "severity": "Low",
+   "url": "http://127.0.0.1:8765/blog/icerik/corum-solar-aku",
+   "msg": "Blogda soru formatlı başlık yok",
+   "fixable": false
+  },
+  {
+   "id": "blog_no_def",
+   "severity": "Low",
+   "url": "http://127.0.0.1:8765/blog/icerik/corum-solar-aku",
+   "msg": "Blogda terim tanımı yok",
+   "fixable": false
+  },
+  {
+   "id": "blog_no_links",
+   "severity": "Low",
+   "url": "http://127.0.0.1:8765/blog/icerik/corum-solar-aku",
+   "msg": "Blogdan ürün/kategoriye iç link yok",
+   "fixable": false
+  }
+ ]
+}

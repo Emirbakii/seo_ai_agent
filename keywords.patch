@@ -1,0 +1,12 @@
+--- keywords.py (yüklediğiniz)	2026-12-15 10:25:48.516079347 +0000
++++ keywords.py (düzeltilmiş)	2026-12-15 10:25:48.527635930 +0000
+@@ -219,6 +219,9 @@
+         if r["volume"] < min_volume:
+             continue
+         cov, hit = coverage(r["keyword"], product_text)
++        nums = [w for w in words(r["keyword"]) if w.isdigit() and w not in STOP]
++        if nums and not all(w in hit for w in nums):      # kelimedeki sayı üründe yoksa (ör. '50 amper' vs 30A) ele
++            continue
+         if cov >= min_cov and any(not h.isdigit() for h in hit):
+             cands.append((r, set(hit)))
+     cands.sort(key=lambda x: (-x[0]["volume"], -len(x[1])))

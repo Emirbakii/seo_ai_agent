@@ -1,0 +1,159 @@
+{
+  "site": "https://www.kamusolar.com",
+  "brand": "Kamusolar",
+  "brands": [
+    "Victron",
+    "Pylontech",
+    "Growatt",
+    "Deye",
+    "Huawei",
+    "Jinko",
+    "Longi",
+    "Canadian Solar",
+    "Torges",
+    "ATL",
+    "Alpex",
+    "Ecosol",
+    "Venta",
+    "Phonosolar",
+    "Phono Solar",
+    "Gazioğlu",
+    "Set Solar",
+    "Setsolar",
+    "Kamusolar",
+    "Havensis",
+    "Lexron",
+    "Hegel",
+    "Tommatech",
+    "Solinved",
+    "Mexxsun",
+    "Fronius",
+    "HT",
+    "HT-SAAE",
+    "CW Enerji",
+    "Schmitt",
+    "Ritar",
+    "Orbus",
+    "Outback",
+    "Schneider"
+  ],
+  "max_pages": 150,
+  "delay": 0.7,
+  "llm": {
+    "provider": "ollama",
+    "host": "http://localhost:11434",
+    "model": "qwen2.5:7b",
+    "temperature": 0.3,
+    "timeout": 180,
+    "num_ctx": 8192
+  },
+  "ideasoft": {
+    "base_url": "https://MAGAZA-ADINIZ.myideasoft.com",
+    "backend": "api",
+    "mcp": {
+      "url": "https://mcp.myideasoft.com/mcp",
+      "page_size": 20
+    },
+    "put_mode": "partial",
+    "field_map": {
+      "product": {
+        "title": "pageTitle",
+        "description": "metaDescription"
+      },
+      "category": {
+        "title": "pageTitle",
+        "description": "metaDescription"
+      }
+    }
+  },
+  "limits": {
+    "title_min": 30,
+    "title_max": 60,
+    "desc_min": 110,
+    "desc_max": 155,
+    "max_similarity": 0.8
+  },
+  "seoplus": {
+    "content_field": "showcaseFooterContent",
+    "product_details": true,
+    "tags": true,
+    "tag_min_products": 3,
+    "tag_max_new": 25,
+    "product_min_facts": 2,
+    "seo_pref": true
+  },
+  "keywords": {
+    "provider": "csv",
+    "csv": "anahtar-kelimeler.csv",
+    "top_n": 3,
+    "min_volume": 10
+  },
+  "google_docs": [
+    "https://developers.google.com/search/docs/appearance/title-link",
+    "https://developers.google.com/search/docs/appearance/snippet",
+    "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+  ],
+  "ideasoft_docs": [
+    {
+      "name": "api",
+      "url": "https://www.ideasoft.com.tr/application-programming-interface-nedir/",
+      "max_pages": 80
+    },
+    {
+      "name": "yardim",
+      "url": "https://www.ideasoft.com.tr/yardim/",
+      "max_pages": 120
+    },
+    {
+      "name": "mcp",
+      "url": "https://ideasoft.dev/tr/mcp/overview",
+      "prefix": "/tr/mcp",
+      "max_pages": 30,
+      "extra": [
+        "https://ideasoft.dev/tr/mcp/setup",
+        "https://ideasoft.dev/tr/mcp/tools.generated",
+        "https://ideasoft.dev/tr/admin-api/product",
+        "https://ideasoft.dev/tr/admin-api/category",
+        "https://www.ideasoft.com.tr/sayfa/admin-mcp-server"
+      ]
+    },
+    {
+      "name": "seo-yardim",
+      "url": "https://www.ideasoft.com.tr/yardim/seo-etiket-sistemi/",
+      "prefix": "/yardim/",
+      "max_pages": 8,
+      "extra": [
+        "https://www.ideasoft.com.tr/yardim/urun-sayfasi-seo-ayarlari/",
+        "https://www.ideasoft.com.tr/yardim/marka-sayfasi-seo-ayarlari/",
+        "https://www.ideasoft.com.tr/yardim/kategori-sayfasi-seo-ayari/",
+        "https://www.ideasoft.com.tr/yardim/seo-analizi-uygulamasi/",
+        "https://www.ideasoft.com.tr/yardim/diger-seo-ayarlari/",
+        "https://www.ideasoft.com.tr/yardim/anasayfa-seo-ayarlari/"
+      ]
+    },
+    {
+      "name": "api-sema",
+      "url": "https://ideasoft.dev/tr/admin-api/product",
+      "prefix": "/tr/admin-api/none",
+      "max_pages": 9,
+      "extra": [
+        "https://ideasoft.dev/tr/admin-api/brand",
+        "https://ideasoft.dev/tr/admin-api/category",
+        "https://ideasoft.dev/tr/admin-api/tag",
+        "https://ideasoft.dev/tr/admin-api/producttag",
+        "https://ideasoft.dev/tr/admin-api/productdetail",
+        "https://ideasoft.dev/tr/admin-api/seosetting",
+        "https://ideasoft.dev/tr/admin-api/seopref"
+      ]
+    }
+  ],
+  "gsc": {
+    "site_url": "sc-domain:kamusolar.com",
+    "days": 90,
+    "min_impressions": 10,
+    "refresh_days": 7
+  },
+  "oto": {
+    "titles": true
+  }
+}

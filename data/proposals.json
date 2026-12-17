@@ -1,0 +1,73 @@
+[
+ {
+  "id": "12d3301425",
+  "url": "https://www.kamusolar.com/urun/havensis-30a-mppt-solar-sarj-kontrol-12-24v-solar-30amps",
+  "kind": "product",
+  "issues": [
+   "desc_dup",
+   "desc_long",
+   "keyword_opt"
+  ],
+  "old": {
+   "title": "Havensis 30A Mppt Şarj Kontrol Cihazı 12/24 Volt",
+   "description": "Havensis 40A MPPT Şarj Kontrol Cihazı 12/24V güneş enerjisi sistemlerinde maksimum verim sağlar. %99’a varan MPPT izleme performansı ile panel gücünü en üst seviyede aküye aktarır. Jel, AGM ve lityum akü uyumlu yapısı, gelişmiş koruma sistemleri ve LCD ekran desteği ile karavan, tekne ve off-grid sistemler için ideal çözümdür. Enerjinizi akıllıca yönetin, kayıpları minimuma indirin."
+  },
+  "new": {
+   "title": "Havensis 30A MPPT Şarj Kontrol 12/24V Fiyatı | Kamusolar",
+   "description": "Havensis 30A MPPT Şarj Kontrol 12/24V için genel bilgiler, özellikler ve fiyat bilgileri. Inceleyin ve satın alabilirsiniz."
+  },
+  "source": "ai",
+  "ai_note": "",
+  "keywords": [],
+  "status": "pending",
+  "api": null
+ },
+ {
+  "id": "6fd301e186",
+  "url": "https://www.kamusolar.com/urun/havensis-80a-mppt-solar-sarj-kontrol-cihazi-havensis-solar-80amps-150-80",
+  "kind": "product",
+  "issues": [
+   "desc_dup",
+   "desc_long",
+   "keyword_opt",
+   "title_long"
+  ],
+  "old": {
+   "title": "Havensis 80a Mppt Şarj Kontrol Cihazı 12/24/36/48 Volt - 150 Volt",
+   "description": "Havensis 40A MPPT Şarj Kontrol Cihazı 12/24V güneş enerjisi sistemlerinde maksimum verim sağlar. %99’a varan MPPT izleme performansı ile panel gücünü en üst seviyede aküye aktarır. Jel, AGM ve lityum akü uyumlu yapısı, gelişmiş koruma sistemleri ve LCD ekran desteği ile karavan, tekne ve off-grid sistemler için ideal çözümdür. Enerjinizi akıllıca yönetin, kayıpları minimuma indirin."
+  },
+  "new": {
+   "title": "Havensis 80A MPPT Şarj Kontrol 12/24/36/48V | Kamusolar",
+   "description": "Havensis 80A MPPT Şarj Kontrol 12/24/36/48V. 6800W max. panel desteği, %97,5 verim. Kamusolar'da detaylı özellikler ve fiyatları inceleyin."
+  },
+  "source": "ai",
+  "ai_note": "",
+  "keywords": [],
+  "status": "pending",
+  "api": null
+ },
+ {
+  "id": "8b76a47bc6",
+  "url": "https://www.kamusolar.com/urun/12ah-12v-agm-aku",
+  "kind": "product",
+  "issues": [
+   "desc_eq_title",
+   "keyword_opt",
+   "title_no_brand",
+   "title_short"
+  ],
+  "old": {
+   "title": "12AH-12V AGM AKÜ",
+   "description": "12AH-12V AGM AKÜ"
+  },
+  "new": {
+   "title": "12AH-12V AGM AKÜ Fiyatı ve Özellikleri | Kamusolar",
+   "description": "12AH-12V AGM AKÜ, 24 ay garanti, 12V, 10 saat 12.00 AH, 3 saat 9,33 AH, 1 saat 7,92 AH. Kamusolar'da detaylı özellikler ve fiyatları için inceleyin."
+  },
+  "source": "ai",
+  "ai_note": "",
+  "keywords": [],
+  "status": "pending",
+  "api": null
+ }
+]

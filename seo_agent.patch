@@ -1,0 +1,185 @@
+--- seo_agent.py (yüklediğiniz)	2026-12-15 10:25:48.514735050 +0000
++++ seo_agent.py (düzeltilmiş)	2026-12-15 10:25:48.528682836 +0000
+@@ -149,23 +149,29 @@
+     return s[:n].rsplit(" ", 1)[0].rstrip(" ,.-|")
+ 
+ 
+-def fit_title(title, brand, max_len):
+-    """Başlık max_len karakteri aşıyorsa | Brand ekini koruyarak akıllı kısaltma yapar."""
++def fit_title(title, brand, max_len, protect=()):
++    """Başlık max_len'i aşıyorsa | Brand ekini koruyarak akıllı kısaltma yapar.
++    protect: hedef anahtar kelime / trend ifadeleri; içlerinde geçen sözcükler silinmez (ör. 'şarj kontrol cihazı')."""
+     t = polish_tr_text(title)
+     if len(t) <= max_len:
+         return t
+     suf = f" | {brand}"
+     has_suf = t.endswith(suf)
+     core = t[:-len(suf)].strip() if has_suf else t
+-    replacements = [
++    replacements = [                      # önce ticari dolgu, sonra birim kısaltması, EN SON ürün tipi sözcüğü
++        (r"\bFiyatı ve Özellikleri\b", "Fiyatı"),
+         (r"\b(\d+(?:/\d+)*)\s*Volt\b", r"\1V"),
+         (r"\b(\d+(?:/\d+)*)\s*Watt\b", r"\1W"),
+-        (r"\bŞarj Kontrol Cihazı\b", "Şarj Kontrol"),
+-        (r"\bGüneş Enerjisi\b", "Solar"),
+-        (r"\bFiyatı ve Özellikleri\b", "Fiyatı"),
+         (r"\bÇeşitleri ve Fiyatları\b", "Fiyatları"),
++        (r"\bGüneş Enerjisi\b", "Solar"),
++        (r"\s+Fiyatı\b", ""),
++        (r"\bŞarj Kontrol Cihazı\b", "Şarj Kontrol"),
+     ]
++    prot = [tl(x) for x in protect if x]
+     for rx, rep in replacements:
++        m = re.search(rx, core, flags=re.I)
++        if m and any(tl(m.group(0)) in pr for pr in prot):
++            continue
+         core_new = re.sub(rx, rep, core, flags=re.I)
+         cand = f"{core_new}{suf}" if has_suf else core_new
+         if len(cand) <= max_len:
+@@ -241,6 +247,31 @@
+     return False
+ 
+ 
++FILLER = ["genel bilgiler", "satın alabilirsiniz", "detaylı özellikler ve fiyatları", "özellikler ve fiyat bilgileri",
++          "fiyat bilgileri", "daha fazla bilgi için", "hemen satın al", "<", ">"]
++
++
++def quality_issues(ds, facts):
++    """Metin kurallara uysa bile jenerik/dolgu ise reddet: ürüne özgü somut bilgi içermeli."""
++    why, low = [], tl(ds)
++    hit = [f for f in FILLER if f in low]
++    if hit:
++        why.append(f"description dolgu/jenerik ifade veya yer tutucu içeriyor: {hit}")
++    pool = " ".join(facts.get("ozellikler", [])) + " " + facts.get("aciklama", "")
++    ft = {w for w in KW.words(pool) if len(w) > 3 or w.isdigit()} - set(KW.words(facts.get("name", ""))) - KW.STOP - KW.UNITS
++    if len(ft) >= 4 and len({w for w in KW.words(ds) if w in ft}) < 2:
++        why.append("description ürüne özgü somut bilgi (özellik/uyumluluk/kullanım) içermiyor; kullanabileceğin bilgiler: "
++                   + ", ".join(sorted(ft)[:12]))
++    return why
++
++
++def relevant_trend(tr, product_text):
++    """Canlı arama önerisi bu ürüne uyuyor mu? Sayılar (ör. '50 amper') üründe de bulunmalı, kelimelerin %85'i eşleşmeli."""
++    cov, hit = KW.coverage(tr, product_text)
++    nums = [w for w in KW.words(tr) if w.isdigit() and w not in KW.STOP]
++    return cov >= 0.85 and all(n in hit for n in nums)
++
++
+ def has_any_brand(cfg, title):
+     t_low = tl(title)
+     if not t_low:
+@@ -587,8 +618,8 @@
+     return polish_tr_text(title), polish_tr_text(desc if len(desc) <= L["desc_max"] else trunc(desc, L["desc_max"]))
+ 
+ 
+-EXAMPLE = {"title": "Akıllı MPPT Şarj Kontrol Cihazı Fiyatı | Kamusolar",
+-           "description": "Akıllı MPPT Şarj Kontrol Cihazı Kamusolar'da. Teknik değerler, uyumluluk ve fiyat bilgisi için ürün sayfasını inceleyin; sorularınız için bize ulaşın."}
++EXAMPLE = {"title": "<Marka Model Ürün Tipi> <Önemli Değer> Fiyatı | Kamusolar",
++           "description": "<Ürün adı>: <gerçek özellik 1>, <gerçek özellik 2>, <uyumluluk veya kullanım alanı>. <Garanti varsa süresi>. Kamusolar'da inceleyin."}
+ 
+ 
+ def google_rules():
+@@ -629,11 +660,13 @@
+     sysmsg = open(KB_PATH, encoding="utf-8").read() + "\n\n## Google resmi kuralları (özet)" + google_rules()
+     fx = {k: v for k, v in p["facts"].items() if k not in ("hedef_anahtar_kelimeler", "canli_arama_trendleri")}
+     fx["kw"] = [k["kelime"] for k in kws]
+-    if trends:
+-        fx["canli_trendler"] = trends[:4]
++    # NOT: trend/anahtar kelimelerdeki rakamlar doğrulama listesine EKLENMEZ (başka ürünün '50 amper'i bu ürüne yazılmasın)
++    protect = [k["kelime"] for k in kws] + list(trends)
+     rules = [
+         f"title KESİNLİKLE {L['title_min']}-{L['title_max']} karakter arasında olsun (boşluklar ve ' | {cfg['brand']}' dahil en fazla {L['title_max']} karakter!)",
+-        f"title uzun gelirse '12/24/36/48 Volt' yerine '12/24/36/48V', 'Şarj Kontrol Cihazı' yerine 'Şarj Kontrol' yazarak {L['title_max']} karakterin altına indir; voltaj/amper/watt değerlerini ASLA silme",
++        f"title uzun gelirse önce 'Fiyatı ve Özellikleri'ni 'Fiyatı' yap, '12/24/36/48 Volt' yerine '12/24/36/48V' yaz; hedef anahtar kelimeleri/canlı arama ifadelerini (ör. 'şarj kontrol cihazı') ve voltaj/amper/watt değerlerini ASLA silme",
++        "description jenerik olmasın: 'genel bilgiler', 'fiyat bilgileri', 'satın alabilirsiniz' gibi dolgu yazma; özellik tablosu/açıklamadan en az 2 somut bilgi (uyumluluk, kullanım alanı, güç, kapasite, koruma vb.) cümle içinde ver",
++        "ornek_cikti_bicimi yalnızca biçim örneğidir: <...> yer tutucularını ve örnekteki sözcükleri kopyalama",
+         "TAMAMI BÜYÜK HARF (ALL CAPS) yazma; marka/model adını okunaklı yaz (ör. '12Ah 12V AGM Akü', teknik kısaltmalar hariç: MPPT, AGM, TOPCon, LiFePO4, DC, AC)",
+         f"description {L['desc_min']}-{L['desc_max']} karakter arasında olsun",
+         "dogrulanmis_bilgiler dışında HİÇBİR rakam yazma (yıl, garanti süresi, yüzde, arama hacmi dahil)",
+@@ -670,7 +703,7 @@
+             if log: log(f"  deneme {n}: {note}: {raw[:120]!r}")
+             feedback = "\n\nGERİ BİLDİRİM: Önceki yanıtın reddedildi, geçerli JSON değildi. Yalnızca JSON döndür."
+             continue
+-        reasons = [r for r in (check(t, "title", fx, L), check(ds, "description", fx, L)) if r] + kw_issues(t, ds, kws)
++        reasons = [r for r in (check(t, "title", fx, L), check(ds, "description", fx, L)) if r] + kw_issues(t, ds, kws) + quality_issues(ds, p["facts"])
+         if others:
+             best = max(((similar(ds, o[0], nt, o[1]), o[0]) for o in others), default=(0, ""))
+             if best[0] > L.get("max_similarity", 0.8):
+@@ -678,7 +711,7 @@
+         if not reasons:
+             return t, ds, "ai", ""
+         if len(reasons) == 1 and "title" in reasons[0] and "fazla" in reasons[0]:
+-            t_fit = fit_title(t, cfg["brand"], L["title_max"])
++            t_fit = fit_title(t, cfg["brand"], L["title_max"], protect)
+             if not check(t_fit, "title", fx, L) and not kw_issues(t_fit, ds, kws):
+                 last_good_ai = (t_fit, ds)
+         note = "; ".join(reasons)
+@@ -778,15 +811,19 @@
+         ids = {i["id"] for i in audit["issues"] if i["url"] == p["url"] and i["fixable"]}
+         kws = KW.pick(kwdb, p["facts"].get("name", "") + " " + p["facts"].get("category", ""), kc.get("top_n", 3), kc.get("min_volume", 10)) if kwdb else []
+         seed_key = next((s for s in KW.build_seeds([p]) if s in live_trends and live_trends[s]), "")
+-        trends = live_trends.get(seed_key, [])[:4] if seed_key else []
++        trends = live_trends.get(seed_key, []) if seed_key else []
++        ptxt = " ".join([p["facts"].get("name", ""), p["facts"].get("category", ""), " ".join(p["facts"].get("ozellikler", []))])
++        trends = [t for t in trends if relevant_trend(t, ptxt)][:4]
+ 
+         kw_opp = bool(kws and kw_issues(p["title"], p["desc"], kws))
+         trend_opp = bool(trends and not any(KW.coverage(tr, p["title"] + " " + p["desc"])[0] >= 0.8 for tr in trends))
+         store_brand_opp = bool(p["title"] and not has_store_brand(cfg, p["title"]))
+         if not ids and not kw_opp and not trend_opp and not store_brand_opp:
+             continue
+-        if kw_opp or trend_opp or store_brand_opp:
++        if kw_opp or trend_opp:                  # yalnızca marka eksikliği açıklamayı yeniden yazdırmaz (title_no_brand ayrı kural)
+             ids.add("keyword_opt")
++        if store_brand_opp:
++            ids.add("title_no_brand")
+ 
+         if kws:
+             p["facts"]["hedef_anahtar_kelimeler"] = kws
+@@ -865,7 +902,11 @@
+     if not props:
+         sys.exit("Öneri yok. Önce 'propose' çalıştırın.")
+     api = Ideasoft(cfg) if live else None
++    if auto and live and not limit:
++        sys.exit("--auto --live için --limit gerekli (örn. --limit 10): onaysız toplu yazma yalnızca küçük partilerle yapılır.")
+     pend = [p for p in props if p["status"] == "pending"][: limit or None]
++    if auto and live and ask(f"{len(pend)} değişiklik tek tek sorulmadan IdeaSoft'a YAZILACAK (yedek alınır). Devam için 'evet' yazın > ") != "evet":
++        return
+     mod = "CANLI (onayladıklarınız IdeaSoft'a yazılır)" if live else "DRY-RUN (hiçbir şey yazılmaz)"
+     print(f"\n{len(pend)} öneri onayınızı bekliyor. Mod: {mod}")
+     bpath = P("backups", dt.datetime.now().strftime("%Y%m%d-%H%M%S") + ".jsonl")
+@@ -880,6 +921,10 @@
+             print("  ! IdeaSoft'ta eşleşen kayıt/alan doğrulanamadı: uygulanamaz (CSV'de duruyor).")
+             stats["uygulanamaz"] += 1
+             continue
++        if auto and pr["source"] != "ai":
++            print("  --auto: şablon önerisi (AI üretemedi), otomatik yazılmaz; elle onaylayın.")
++            stats["atlandı(auto)"] += 1
++            continue
+         ans = "e" if yes_all else ask("  Uygulansın mı? [e]vet / [h]ayır / [d]üzenle / [t]üm kalanlar / [q]çıkış > ")
+         if ans == "q":
+             break
+@@ -1154,6 +1199,7 @@
+ def cmd_rules_update(cfg):
+     out = ["# Google resmi belgelerinden çıkarılan kurallar (YEREL MODEL ÖZETİ - kaynağı kontrol edin)",
+            f"Güncelleme: {dt.date.today()}", ""]
++    got = 0
+     for url in cfg.get("google_docs", []):
+         try:
+             r = requests.get(url, headers={"User-Agent": UA}, timeout=30)
+@@ -1169,11 +1215,15 @@
+         slug = re.sub(r"\W+", "-", urlparse(url).path.strip("/"))[-60:] or "belge"
+         with open(P("data", "google-kaynaklar", slug + ".txt"), "w", encoding="utf-8") as f:
+             f.write(f"{url}\n{dt.date.today()}\n\n{text}")
++        got += 1
+         print("  indirildi:", url, f"({len(text)} karakter)")
+         summ = llm_text(cfg, "Sen SEO uzmanısın. Yalnızca verilen belgede AÇIKÇA yazan şeyleri aktar.",
+                         f"Belge: {url}\n\n{text[:6000]}\n\nGörev: Bu belgeden başlık (title), meta description ve ürün/sayfa içeriği yazımıyla "
+                         "ilgili kuralları Türkçe, madde madde (en fazla 8) çıkar. Belgede olmayan hiçbir şey ekleme.", max_tokens=700)
+         out += [f"## Kaynak: {url}", summ.strip() if summ else "(özet üretilemedi; ham metin data/google-kaynaklar/ altında)", ""]
++    if not got:
++        print("Hiçbir Google belgesi alınamadı; mevcut kural özeti korundu.")
++        return False
+     with open(P("data", "google-kurallari.md"), "w", encoding="utf-8") as f:
+         f.write("\n".join(out))
+     print("Yazıldı:", P("data", "google-kurallari.md"), "(bundan sonra öneri üretiminde kullanılır)")
